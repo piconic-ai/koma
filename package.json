@@ -16,7 +16,7 @@
     "@barefootjs/client": "0.43.0",
     "@barefootjs/hono": "0.43.0",
     "@barefootjs/jsx": "0.43.0",
-    "hono": "^4.13.24"
+    "hono": "^5.0.0"
   },
   "devDependencies": {
     "@barefootjs/test": "0.43.0",
