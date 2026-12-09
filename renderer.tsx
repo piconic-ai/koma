@@ -1,4 +1,5 @@
 import { jsxRenderer } from 'hono/jsx-renderer'
+import { BfPortals } from '@barefootjs/hono/portals'
 import { BfScripts } from '@barefootjs/hono/scripts'
 
 declare module 'hono' {
@@ -40,6 +41,9 @@ export const renderer = jsxRenderer(({ children, title }) => (
     </head>
     <body>
       {children}
+      {/* Outlet for SSR-portaled elements such as SelectContent. Without it
+          they are dropped from the HTML. */}
+      <BfPortals />
       <BfScripts />
     </body>
   </html>
