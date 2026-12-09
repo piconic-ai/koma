@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.1.2](https://github.com/piconic-ai/koma/compare/v0.1.1...v0.1.2) - 2026-12-09
+
+- Update BarefootJS to 0.43, Hono to v5, and move to the cf CLI by @kfly8 in https://github.com/piconic-ai/koma/pull/65
+
 ## [v0.1.1](https://github.com/piconic-ai/koma/compare/v0.1.0...v0.1.1) - 2026-09-23
 
 - Fix release branch push: fully qualify the destination ref by @kfly8 in https://github.com/piconic-ai/koma/pull/60
