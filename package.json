@@ -25,6 +25,7 @@
     "@types/bun": "latest",
     "@unocss/cli": "^66.0.0",
     "@unocss/preset-wind4": "^66.0.0",
+    "cf": "^1.0.0",
     "concurrently": "^9.0.0",
     "shiki": "^4.1.0",
     "typescript": "^5.6.0",
