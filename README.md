@@ -24,8 +24,12 @@ Production (`koma.piconic.ai`) deploys when a tagpr release PR is merged
 [Worker Preview](https://developers.cloudflare.com/workers/previews/) on
 push, at `https://<branch-name>-koma.<subdomain>.workers.dev`, with its own
 logs under the Preview's Observability tab (Cloudflare dashboard → koma
-Worker → Previews). Previews are configured by the `previews` block in
-`wrangler.jsonc`.
+Worker → Previews). Previews are configured by the `ctx.isPreview` branch in
+`cloudflare.config.ts`.
+
+Cloudflare Workers Builds runs `bun install && bun run build`, then
+`bun run deploy:production` on `release` and `bun run deploy:preview` on
+every other branch.
 
 ## Contact
 

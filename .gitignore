@@ -27,3 +27,6 @@ yarn-error.log*
 .idea/
 .vscode/
 *.swp
+
+# cf build output, generated types and local state
+.cloudflare/

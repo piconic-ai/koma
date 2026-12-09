@@ -5,9 +5,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite build && unocss && concurrently -k -n vite,uno,server -c blue,magenta,green \"vite dev\" \"unocss --watch\" \"bunx wrangler dev --live-reload\"",
+    "dev": "vite build && unocss && concurrently -k -n vite,uno,server -c blue,magenta,green \"vite dev\" \"unocss --watch\" \"cf dev -- --live-reload\"",
     "build": "vite build && unocss",
-    "deploy": "bun run build && bunx wrangler deploy",
+    "deploy": "bun run build && cf deploy",
+    "deploy:production": "cf deploy",
+    "deploy:preview": "cf previews deploy",
     "watch": "concurrently -k -n vite,uno -c blue,magenta \"vite dev\" \"unocss --watch\"",
     "test": "bun test"
   },
